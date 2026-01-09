@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@keyframes typingWithBlink {
+  0%,
+  100% {
+    width: 0%;
+    border-color: white;
+  }
+  25% {
+    border-color: transparent;
+  }
+  50%,
+  90% {
+    width: 100%;
+    border-color: white;
+  }
+  75% {
+    border-color: transparent;
+  }
+}
+
+:root {
+  --color-background: #1e1f20;
+  --color-background-alt: #1b1b1b;
+  --color-text-primary: #cccccc;
+  --color-background-secondary: #1d1d1d;
+  --color-background-modal: #282a2c;
+  --color-background-hover: #2a2b2d;
+}
+
+@theme {
+  --animate-typing-blink: typingWithBlink 5s steps(30) infinite;
+}
+
+body {
+  background-color: #1b1b1b;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: white;
+}
+
+button {
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #777;
+}

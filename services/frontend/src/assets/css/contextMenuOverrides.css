@@ -1,0 +1,12 @@
+.szh-menu {
+  color: var(--color-text-primary);
+  background-color: var(--color-background-alt);
+}
+.szh-menu__item {
+  color: var(--color-text-primary);
+  background-color: var(--color-background-alt);
+}
+.szh-menu__item--hover {
+  background-color: #555;
+  color: var(--color-text-primary);
+}

@@ -1,0 +1,37 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx nodemon -L --inspect=0.0.0.0:9229 index.js --watch ./ --watch ../shared",
+    "test": "npx jest --watch ./ --watch"
+  },
+  "dependencies": {
+    "agenda": "^5.0.0",
+    "babel-jest": "^30.2.0",
+    "bcryptjs": "^3.0.3",
+    "cookie": "^0.7.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jest": "^30.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.20.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.10",
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@shelf/jest-mongodb": "^6.0.0",
+    "@swc/core": "^1.15.3",
+    "@swc/jest": "^0.2.39"
+  }
+}

@@ -1,0 +1,31 @@
+.react-datepicker-wrapper input {
+  display: none;
+}
+.react-datepicker__header {
+  background-color: var(--color-background-alt);
+}
+.react-datepicker__current-month {
+  color: var(--color-text-primary);
+}
+.react-datepicker {
+  background-color: var(--color-background-alt);
+}
+.react-datepicker__day-name,
+.react-datepicker__day,
+.react-datepicker__time-name {
+  color: var(--color-text-primary);
+}
+.react-datepicker__day:not([aria-disabled="true"]):hover,
+.react-datepicker__month-text:not([aria-disabled="true"]):hover,
+.react-datepicker__quarter-text:not([aria-disabled="true"]):hover,
+.react-datepicker__year-text:not([aria-disabled="true"]):hover {
+  background-color: #fff;
+  color: var(--color-background-alt);
+}
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__month-text--keyboard-selected,
+.react-datepicker__quarter-text--keyboard-selected,
+.react-datepicker__year-text--keyboard-selected {
+  background-color: #555;
+  color: var(--color-text-primary);
+}
